@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/.env
+backend/data/
+
+# Node
+node_modules/
+frontend/dist/
+
+# 杂项
+.browser-profile/
+explore_output/
+.DS_Store
+# Secrets / local env
+.env
+**/.env
+# VSR clone env (external repo)
+vsrEnv/
+# Build / logs / scratch
+backend/dist/
+*.log
+.chrome-cdp/
+Video_transfrom/
